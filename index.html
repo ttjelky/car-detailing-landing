@@ -13,16 +13,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300..700&family=Tektur:wght@400..600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <a class="skip" href="#main">До змісту</a>
 
-  <!-- Шапка: тонкий рядок, як на постері. Прозора, після прокрутки — скло -->
+  <!-- Шапка: три острівці, що висять над сторінкою -->
   <header class="header" data-header>
-    <a class="logo" href="#top" aria-label="GRAFIT — на початок">GRAFIT</a>
+    <a class="island island--logo" href="#top" aria-label="GRAFIT — на початок">
+      <span class="logo-mark" aria-hidden="true">G</span>
+      <span class="logo-word">GRAFIT</span>
+    </a>
 
-    <nav class="nav" aria-label="Головна навігація" data-nav>
+    <nav class="island island--nav" aria-label="Головна навігація" data-nav>
       <span class="nav-indicator" aria-hidden="true" data-indicator></span>
       <a href="#principles">Принципи</a>
       <a href="#services">Послуги</a>
@@ -32,8 +35,8 @@
     </nav>
 
     <div class="header-end">
-      <a class="header-cta" href="#contact">Записатись <span class="arrow">→</span></a>
-      <button class="burger" aria-label="Меню" aria-expanded="false" data-burger>
+      <a class="btn btn--light btn--sm" href="#contact">Записатись <span class="arrow">→</span></a>
+      <button class="island burger" aria-label="Меню" aria-expanded="false" data-burger>
         <span></span><span></span>
       </button>
     </div>
@@ -62,42 +65,27 @@
           </header>
           <div class="poster-body">
             <h1 class="poster-title split">Краса через простоту</h1>
-            <p class="poster-note">Кожен крок має причину. Нічого заради ефекту — тільки те, що лишається з авто на роки.</p>
           </div>
-          <footer class="poster-dots" aria-hidden="true"><i></i><i></i></footer>
         </article>
 
         <article class="poster poster--grey">
-          <header class="poster-top">
-            <span class="poster-kicker">Принципи Графіту</span>
-          </header>
           <span class="num num--giant" aria-hidden="true">02</span>
           <div class="poster-body poster-body--center">
             <h2 class="poster-title split">Викликати емоцію</h2>
             <p class="poster-note">Емоція — фінальна точка будь-якої роботи. Ви маєте відчути авто ще до того, як сядете за кермо: дзеркало лаку, запах шкіри, тиша салону.</p>
           </div>
-          <footer class="poster-dots" aria-hidden="true"><i></i><i></i></footer>
         </article>
 
         <article class="poster poster--photo" style="--img: url('assets/img/hero-bugatti.jpg'); --pos: 50% 45%">
-          <header class="poster-top">
-            <span class="poster-kicker">Принципи Графіту</span>
+          <header class="poster-top poster-top--end">
+            <span class="num" aria-hidden="true">03</span>
           </header>
-          <span class="num num--center" aria-hidden="true">03</span>
           <div class="poster-body">
             <h2 class="poster-title poster-title--sm split">Деталь — для кожного</h2>
-            <p class="poster-note">Hatchback чи гіперкар — однаковий стандарт, однакова лампа, однакова увага до кожного міліметра.</p>
           </div>
-          <footer class="poster-dots" aria-hidden="true"><i></i><i></i></footer>
         </article>
       </div>
 
-      <div class="ticker" aria-hidden="true">
-        <div class="ticker-track">
-          <span>Полірування</span><span>Кераміка 9H</span><span>PPF-плівка</span><span>Хімчистка</span><span>Детейлінг-мийка</span><span>Тонування</span>
-          <span>Полірування</span><span>Кераміка 9H</span><span>PPF-плівка</span><span>Хімчистка</span><span>Детейлінг-мийка</span><span>Тонування</span>
-        </div>
-      </div>
     </section>
 
     <!-- ============ Маніфест + цифри ============ -->
@@ -355,6 +343,6 @@
   <div class="toast" role="status" aria-live="polite" data-toast></div>
   <div class="grain" aria-hidden="true"></div>
 
-  <script src="main.js?v=3" defer></script>
+  <script src="main.js?v=4" defer></script>
 </body>
 </html>

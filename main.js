@@ -92,7 +92,8 @@
     links.forEach((l) => l.classList.toggle('is-active', l === a));
     if (!a) { indicator.style.opacity = 0; return; }
     indicator.style.opacity = 1;
-    indicator.style.transform = `translateX(${a.offsetLeft + (a.offsetWidth - indicator.offsetWidth) / 2}px)`;
+    indicator.style.width = `${a.offsetWidth}px`;
+    indicator.style.transform = `translateX(${a.offsetLeft}px)`;
   };
   const sections = links.map((a) => $(a.getAttribute('href'))).filter(Boolean);
   const onScroll = () => {
