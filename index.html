@@ -13,19 +13,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300..700&family=Tektur:wght@400..600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <a class="skip" href="#main">До змісту</a>
 
-  <!-- Шапка: три острівці, що висять над сторінкою -->
+  <!-- Шапка: тонкий рядок, як на постері. Прозора, після прокрутки — скло -->
   <header class="header" data-header>
-    <a class="island island--logo" href="#top" aria-label="GRAFIT — на початок">
-      <span class="logo-mark" aria-hidden="true">G</span>
-      <span class="logo-word">GRAFIT</span>
-    </a>
+    <a class="logo" href="#top" aria-label="GRAFIT — на початок">GRAFIT</a>
 
-    <nav class="island island--nav" aria-label="Головна навігація" data-nav>
+    <nav class="nav" aria-label="Головна навігація" data-nav>
       <span class="nav-indicator" aria-hidden="true" data-indicator></span>
       <a href="#principles">Принципи</a>
       <a href="#services">Послуги</a>
@@ -35,8 +32,8 @@
     </nav>
 
     <div class="header-end">
-      <a class="btn btn--light btn--sm" href="#contact">Записатись <span class="arrow">→</span></a>
-      <button class="island burger" aria-label="Меню" aria-expanded="false" data-burger>
+      <a class="header-cta" href="#contact">Записатись <span class="arrow">→</span></a>
+      <button class="burger" aria-label="Меню" aria-expanded="false" data-burger>
         <span></span><span></span>
       </button>
     </div>
@@ -56,11 +53,6 @@
   <main id="main">
     <!-- ============ HERO: триптих постерів ============ -->
     <section class="hero sheet sheet--dark" id="top">
-      <div class="hero-meta wrap">
-        <span class="label">GRAFIT Detail Studio</span>
-        <span class="label hide-sm">Київ, Поділ · з 2016</span>
-        <span class="label"><span class="dot-live"></span>Сьогодні є 2 вільні бокси</span>
-      </div>
 
       <div class="posters" id="principles" data-posters>
         <article class="poster poster--photo" style="--img: url('assets/img/hero-porsche.jpg'); --pos: 18% 60%">
@@ -363,6 +355,6 @@
   <div class="toast" role="status" aria-live="polite" data-toast></div>
   <div class="grain" aria-hidden="true"></div>
 
-  <script src="main.js?v=2" defer></script>
+  <script src="main.js?v=3" defer></script>
 </body>
 </html>
