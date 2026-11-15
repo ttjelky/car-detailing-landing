@@ -594,13 +594,14 @@ ol, ul { list-style: none; }
 /* ---------- Тост ---------- */
 .toast {
   position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom) + 24px); z-index: var(--z-toast);
-  translate: -50% 160%;
+  translate: -50% calc(100% + 48px + env(safe-area-inset-bottom));
+  visibility: hidden;
   padding: 16px 24px; border-radius: var(--r-pill);
   background: var(--paper); color: var(--ink); font-weight: 500; box-shadow: var(--shadow-xl);
-  transition: translate .6s var(--ease-spring);
+  transition: translate .6s var(--ease-spring), visibility 0s .6s;
   width: max-content; max-width: calc(100vw - 32px); text-align: center; border-radius: var(--r-card);
 }
-.toast.is-on { translate: -50% 0; }
+.toast.is-on { translate: -50% 0; visibility: visible; transition: translate .6s var(--ease-spring), visibility 0s; }
 
 /* ---------- Зерно поверх усього (як друк на постері) ---------- */
 .grain {
