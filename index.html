@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>GRAFIT — Detail Studio, Київ</title>
+  <meta name="description" content="GRAFIT Detail Studio — преміальний автодетейлінг у Києві: полірування, керамика, антигравійна плівка, хімчистка салону." />
+  <meta name="theme-color" content="#0b0b0b" />
+  <meta property="og:title" content="GRAFIT — Detail Studio" />
+  <meta property="og:description" content="Ми не миємо машини. Ми повертаємо їм перший день." />
+  <meta property="og:image" content="assets/img/hero-porsche.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0b0b'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='36' fill='%23f3f2ee'%3EG%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300..700&family=Tektur:wght@400..600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <a class="skip" href="#main">До змісту</a>
+
+  <!-- Шапка: три острівці, що висять над сторінкою -->
+  <header class="header" data-header>
+    <a class="island island--logo" href="#top" aria-label="GRAFIT — на початок">
+      <span class="logo-mark" aria-hidden="true">G</span>
+      <span class="logo-word">GRAFIT</span>
+    </a>
+
+    <nav class="island island--nav" aria-label="Головна навігація" data-nav>
+      <span class="nav-indicator" aria-hidden="true" data-indicator></span>
+      <a href="#principles">Принципи</a>
+      <a href="#services">Послуги</a>
+      <a href="#works">Роботи</a>
+      <a href="#prices">Пакети</a>
+      <a href="#contact">Контакти</a>
+    </nav>
+
+    <div class="header-end">
+      <a class="btn btn--light btn--sm" href="#contact">Записатись <span class="arrow">→</span></a>
+      <button class="island burger" aria-label="Меню" aria-expanded="false" data-burger>
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="drawer" data-drawer aria-hidden="true">
+    <nav aria-label="Мобільна навігація">
+      <a href="#principles"><small>01</small>Принципи</a>
+      <a href="#services"><small>02</small>Послуги</a>
+      <a href="#works"><small>03</small>Роботи</a>
+      <a href="#prices"><small>04</small>Пакети</a>
+      <a href="#contact"><small>05</small>Контакти</a>
+    </nav>
+    <a class="btn btn--light" href="tel:+380671234567">+380 67 123 45 67</a>
+  </div>
+
+  <main id="main">
+    <!-- ============ HERO: триптих постерів ============ -->
+    <section class="hero sheet sheet--dark" id="top">
+      <div class="hero-meta wrap">
+        <span class="label">GRAFIT Detail Studio</span>
+        <span class="label hide-sm">Київ, Поділ · з 2016</span>
+        <span class="label"><span class="dot-live"></span>Сьогодні є 2 вільні бокси</span>
+      </div>
+
+      <div class="posters" id="principles" data-posters>
+        <article class="poster poster--photo" style="--img: url('assets/img/hero-porsche.jpg'); --pos: 18% 60%">
+          <header class="poster-top">
+            <span class="poster-kicker">Принципи Графіту</span>
+            <span class="num">01</span>
+          </header>
+          <div class="poster-body">
+            <h1 class="poster-title split">Краса через простоту</h1>
+            <p class="poster-note">Кожен крок має причину. Нічого заради ефекту — тільки те, що лишається з авто на роки.</p>
+          </div>
+          <footer class="poster-dots" aria-hidden="true"><i></i><i></i></footer>
+        </article>
+
+        <article class="poster poster--grey">
+          <header class="poster-top">
+            <span class="poster-kicker">Принципи Графіту</span>
+          </header>
+          <span class="num num--giant" aria-hidden="true">02</span>
+          <div class="poster-body poster-body--center">
+            <h2 class="poster-title split">Викликати емоцію</h2>
+            <p class="poster-note">Емоція — фінальна точка будь-якої роботи. Ви маєте відчути авто ще до того, як сядете за кермо: дзеркало лаку, запах шкіри, тиша салону.</p>
+          </div>
+          <footer class="poster-dots" aria-hidden="true"><i></i><i></i></footer>
+        </article>
+
+        <article class="poster poster--photo" style="--img: url('assets/img/hero-bugatti.jpg'); --pos: 50% 45%">
+          <header class="poster-top">
+            <span class="poster-kicker">Принципи Графіту</span>
+          </header>
+          <span class="num num--center" aria-hidden="true">03</span>
+          <div class="poster-body">
+            <h2 class="poster-title poster-title--sm split">Деталь — для кожного</h2>
+            <p class="poster-note">Hatchback чи гіперкар — однаковий стандарт, однакова лампа, однакова увага до кожного міліметра.</p>
+          </div>
+          <footer class="poster-dots" aria-hidden="true"><i></i><i></i></footer>
+        </article>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>Полірування</span><span>Кераміка 9H</span><span>PPF-плівка</span><span>Хімчистка</span><span>Детейлінг-мийка</span><span>Тонування</span>
+          <span>Полірування</span><span>Кераміка 9H</span><span>PPF-плівка</span><span>Хімчистка</span><span>Детейлінг-мийка</span><span>Тонування</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Маніфест + цифри ============ -->
+    <section class="sheet sheet--dark manifesto">
+      <div class="wrap">
+        <p class="label reveal">Про студію</p>
+        <h2 class="display split-words">Ми не миємо машини. Ми повертаємо їм <em>перший день.</em></h2>
+        <div class="manifesto-grid">
+          <p class="lead reveal">Студія на 4 бокси з денним світлом 6500K, власною водопідготовкою й мийкою без контакту. <span class="hl">Кожне авто веде один майстер</span> — від прийому до видачі.</p>
+          <dl class="stats">
+            <div class="stat reveal"><dt class="label">Авто здано</dt><dd><b data-count="1400">0</b><small>+</small></dd></div>
+            <div class="stat reveal"><dt class="label">Років досвіду</dt><dd><b data-count="9">0</b><small>р.</small></dd></div>
+            <div class="stat reveal"><dt class="label">Гарантія кераміки</dt><dd><b data-count="36">0</b><small>міс</small></dd></div>
+            <div class="stat reveal"><dt class="label">Google рейтинг</dt><dd><b data-count="4.9" data-decimals="1">0</b><small>/5</small></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Послуги ============ -->
+    <section class="sheet sheet--light services" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h-section split-words">Послуги<sup>(06)</sup></h2>
+          <p class="lead reveal">Від швидкого освіження до повного захисту кузова. Ціни — орієнтир для седана; точну назвемо після огляду.</p>
+        </div>
+
+        <ol class="service-list" data-services>
+          <li class="service reveal" data-img="assets/img/wash.jpg">
+            <span class="service-num">01</span>
+            <h3>Детейлінг-мийка</h3>
+            <p>Двофазна мийка, деконтамінація, чистка дисків і арок, сушка теплим повітрям.</p>
+            <span class="service-price">від 1 200 ₴</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </li>
+          <li class="service reveal" data-img="assets/img/mustang.jpg">
+            <span class="service-num">02</span>
+            <h3>Полірування кузова</h3>
+            <p>Абразивна корекція в 2–3 етапи. Прибираємо до 95% павутинки та голограм.</p>
+            <span class="service-price">від 9 500 ₴</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </li>
+          <li class="service reveal" data-img="assets/img/audi-rs6.jpg">
+            <span class="service-num">03</span>
+            <h3>Керамічне покриття</h3>
+            <p>Кераміка 9H у 2 шари: глибокий блиск, гідрофоб і захист від реагентів до 3 років.</p>
+            <span class="service-price">від 14 000 ₴</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </li>
+          <li class="service reveal" data-img="assets/img/amg-gtr.jpg">
+            <span class="service-num">04</span>
+            <h3>Антигравійна плівка PPF</h3>
+            <p>Поліуретан із самовідновленням. Фронт, повна оклейка або мат на глянець.</p>
+            <span class="service-price">від 22 000 ₴</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </li>
+          <li class="service reveal" data-img="assets/img/g-class.jpg">
+            <span class="service-num">05</span>
+            <h3>Хімчистка салону</h3>
+            <p>Глибока чистка шкіри й тканини, озонування, кондиціонер для шкіри.</p>
+            <span class="service-price">від 4 800 ₴</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </li>
+          <li class="service reveal" data-img="assets/img/amg-stripe.jpg">
+            <span class="service-num">06</span>
+            <h3>Тонування та оклейка</h3>
+            <p>Атермальні плівки, смуги, антихром — під ключ і без бульбашок.</p>
+            <span class="service-price">від 3 500 ₴</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </li>
+        </ol>
+      </div>
+      <figure class="service-preview" aria-hidden="true" data-preview><img alt="" /></figure>
+    </section>
+
+    <!-- ============ Роботи ============ -->
+    <section class="sheet sheet--dark works" id="works">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h-section split-words">Роботи<sup>(08)</sup></h2>
+          <p class="lead reveal">Кожна робота — окремий постер. Протягніть повзунок, щоб побачити, як змінюється лак після корекції.</p>
+        </div>
+
+        <!-- Головний кейс: до / після -->
+        <article class="case reveal">
+          <div class="compare" data-compare style="--pos: 52%">
+            <img src="assets/img/amg-black.jpg" alt="Mercedes-AMG GT Black після полірування" class="compare-img" loading="lazy" />
+            <div class="compare-before">
+              <img src="assets/img/amg-black.jpg" alt="" class="compare-img" loading="lazy" />
+            </div>
+            <span class="compare-tag compare-tag--l">До</span>
+            <span class="compare-tag compare-tag--r">Після</span>
+            <div class="compare-handle" aria-hidden="true"><span>⟷</span></div>
+            <input type="range" min="0" max="100" value="52" aria-label="Порівняти до і після" data-compare-input />
+          </div>
+          <div class="case-info">
+            <span class="num num--sm">№ 214</span>
+            <h3>Mercedes-AMG GT&nbsp;R Pro</h3>
+            <p class="lead">Матова Magno-фарба після двох зим. Делікатна корекція без блиску, PPF по фронту й кераміка для мату.</p>
+            <dl class="case-meta">
+              <div><dt class="label">Тривалість</dt><dd>6 днів</dd></div>
+              <div><dt class="label">Корекція</dt><dd>92%</dd></div>
+              <div><dt class="label">Захист</dt><dd>PPF + 9H</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <ul class="work-grid">
+          <li class="work reveal-img" style="--img: url('assets/img/bmw-m4.jpg')">
+            <span class="num num--sm">01</span>
+            <div><h3>BMW M4</h3><p>Полірування · кераміка</p></div>
+          </li>
+          <li class="work work--tall reveal-img" style="--img: url('assets/img/lambo.jpg')">
+            <span class="num num--sm">02</span>
+            <div><h3>Lamborghini Aventador S</h3><p>Повний PPF · хімчистка</p></div>
+          </li>
+          <li class="work reveal-img" style="--img: url('assets/img/ferrari.jpg')">
+            <span class="num num--sm">03</span>
+            <div><h3>Ferrari LaFerrari</h3><p>Концурс-підготовка</p></div>
+          </li>
+          <li class="work work--tall reveal-img" style="--img: url('assets/img/amg-yellow.jpg')">
+            <span class="num num--sm">04</span>
+            <div><h3>Mercedes-AMG GT S</h3><p>PPF фронт · кераміка</p></div>
+          </li>
+          <li class="work reveal-img" style="--img: url('assets/img/bmw-7.jpg')">
+            <span class="num num--sm">05</span>
+            <div><h3>BMW 750Li</h3><p>Хімчистка · озон</p></div>
+          </li>
+          <li class="work reveal-img" style="--img: url('assets/img/camaro-blue.jpg')">
+            <span class="num num--sm">06</span>
+            <div><h3>Chevrolet Camaro SS</h3><p>Полірування в 3 етапи</p></div>
+          </li>
+          <li class="work work--wide reveal-img" style="--img: url('assets/img/studio-camaro.jpg')">
+            <span class="num num--sm">07</span>
+            <div><h3>Наша студія</h3><p>4 бокси · світло 6500K · Київ, Поділ</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Процес ============ -->
+    <section class="sheet sheet--light process">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h-section split-words">Процес<sup>(04)</sup></h2>
+          <p class="lead reveal">Чотири кроки, і на кожному ви отримуєте фото у Telegram. <span class="hl">Без сюрпризів у чеку.</span></p>
+        </div>
+        <ol class="steps">
+          <li class="step reveal"><span class="num">01</span><h3>Огляд під лампою</h3><p>Товщиномір, фото дефектів, чесна оцінка: що можна врятувати, а що — ні.</p></li>
+          <li class="step reveal"><span class="num">02</span><h3>Фіксована ціна</h3><p>Кошторис до гривні й дата видачі. Ціна не змінюється в процесі.</p></li>
+          <li class="step reveal"><span class="num">03</span><h3>Робота майстра</h3><p>Один майстер — одне авто. Фотозвіт після кожного етапу.</p></li>
+          <li class="step reveal"><span class="num">04</span><h3>Видача й догляд</h3><p>Покажемо результат при денному світлі й дамо пам'ятку з догляду.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ Пакети ============ -->
+    <section class="sheet sheet--dark prices" id="prices">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h-section split-words">Пакети<sup>(03)</sup></h2>
+          <p class="lead reveal">Зібрали популярні комбінації — так вигідніше, ніж окремо.</p>
+        </div>
+        <div class="plans">
+          <article class="plan reveal">
+            <span class="label">Refresh</span>
+            <p class="plan-price"><b>6 900</b><small>₴</small></p>
+            <ul><li>Детейлінг-мийка</li><li>Легка полірувальна паста</li><li>Віск-силант 3 міс</li><li>Експрес-чистка салону</li></ul>
+            <a class="btn btn--ghost" href="#contact" data-plan="Refresh">Обрати <span class="arrow">→</span></a>
+          </article>
+          <article class="plan plan--featured reveal">
+            <span class="label">Signature <em class="badge">Обирають найчастіше</em></span>
+            <p class="plan-price"><b>24 500</b><small>₴</small></p>
+            <ul><li>Двоетапна корекція</li><li>Кераміка 9H, 2 шари</li><li>Кераміка дисків і скла</li><li>Хімчистка салону</li><li>Огляд через 6 міс — безкоштовно</li></ul>
+            <a class="btn btn--dark" href="#contact" data-plan="Signature">Обрати <span class="arrow">→</span></a>
+          </article>
+          <article class="plan reveal">
+            <span class="label">Concours</span>
+            <p class="plan-price"><b><small class="from">від</small>68 000</b><small>₴</small></p>
+            <ul><li>Корекція в 3 етапи</li><li>PPF на весь кузов</li><li>Кераміка поверх плівки</li><li>Повна хімчистка й шкіра</li><li>Підмінне авто</li></ul>
+            <a class="btn btn--ghost" href="#contact" data-plan="Concours">Обрати <span class="arrow">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Відгуки ============ -->
+    <section class="sheet sheet--light reviews">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h-section split-words">Відгуки<sup>(4.9)</sup></h2>
+          <p class="lead reveal">218 відгуків у Google Maps. Ось кілька, які ми перечитуємо.</p>
+        </div>
+        <div class="quotes">
+          <figure class="quote reveal">
+            <blockquote>«Віддав M4 з павутинкою після автомийок, забрав дзеркало. Фото кожного етапу в Telegram — окремий кайф.»</blockquote>
+            <figcaption><b>Андрій К.</b><span>BMW M4 · Signature</span></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>«Нарешті студія, де чесно кажуть, що не варто полірувати. Зробили плівку на фронт — пів року без жодного скола.»</blockquote>
+            <figcaption><b>Олена М.</b><span>Porsche Macan · PPF</span></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <blockquote>«Салон після собаки й двох дітей — як з салону. Без запаху хімії. Записуюсь вже втретє.»</blockquote>
+            <figcaption><b>Тарас Л.</b><span>Volvo XC90 · Хімчистка</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Контакти ============ -->
+    <section class="sheet sheet--dark contact" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="label reveal">Запис</p>
+          <h2 class="display split-words">Покажіть нам своє авто.</h2>
+          <dl class="contact-meta">
+            <div class="reveal"><dt class="label">Адреса</dt><dd>Київ, вул. Набережно-Лугова, 8<br />Поділ, в'їзд з двору</dd></div>
+            <div class="reveal"><dt class="label">Графік</dt><dd>Пн–Сб 09:00–20:00<br />Нд — за записом</dd></div>
+            <div class="reveal"><dt class="label">Зв'язок</dt><dd><a href="tel:+380671234567">+380 67 123 45 67</a><br /><a href="#" aria-label="Telegram">@grafit.detail</a></dd></div>
+          </dl>
+        </div>
+
+        <form class="form reveal" data-form novalidate>
+          <label class="field"><span class="label">Ім'я</span><input name="name" autocomplete="name" placeholder="Як до вас звертатись" required /></label>
+          <label class="field"><span class="label">Телефон</span><input name="phone" type="tel" autocomplete="tel" placeholder="+380" required /></label>
+          <label class="field"><span class="label">Авто</span><input name="car" placeholder="Марка, модель, рік" /></label>
+          <fieldset class="field">
+            <legend class="label">Що цікавить</legend>
+            <div class="chips">
+              <label><input type="checkbox" name="svc" value="Полірування" /><span>Полірування</span></label>
+              <label><input type="checkbox" name="svc" value="Кераміка" /><span>Кераміка</span></label>
+              <label><input type="checkbox" name="svc" value="PPF" /><span>PPF</span></label>
+              <label><input type="checkbox" name="svc" value="Хімчистка" /><span>Хімчистка</span></label>
+              <label><input type="checkbox" name="svc" value="Signature" data-chip="Signature" /><span>Пакет Signature</span></label>
+              <label><input type="checkbox" name="svc" value="Не знаю" /><span>Ще не знаю</span></label>
+            </div>
+          </fieldset>
+          <button class="btn btn--light btn--lg" type="submit">Надіслати заявку <span class="arrow">→</span></button>
+          <p class="note">ⓘ Передзвонимо за 15 хвилин у робочий час. Огляд — безкоштовний.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer sheet sheet--black">
+    <div class="wrap footer-row">
+      <span class="label">© 2026 GRAFIT Detail Studio</span>
+      <button class="label linkish" type="button" data-motion-toggle>Менше анімації</button>
+      <a class="label linkish" href="#top">Нагору ↑</a>
+    </div>
+    <p class="wordmark" aria-hidden="true" data-fit>GRAFIT</p>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <script src="main.js?v=2" defer></script>
+</body>
+</html>
