@@ -1,4 +1,26 @@
-# GRAFIT — Detail Studio
+<div align="center">
+
+# GRAFIT
+
+**A website concept for a car detailing studio in Kyiv.**
+
+Poster aesthetics: outlined numbers, film grain, oversized type and sections that slide over one another. Designed and built from scratch — no frameworks, no build step.
+
+[Live site](https://ttjelky.github.io/car-detailing-landing/) · [Case study](https://ttjelky.github.io/portfolio/en/work/grafit/)
+
+<img src="docs/desktop.jpg" width="100%" alt="GRAFIT — first screen" />
+
+<img src="docs/mobile-hero.jpg" width="220" alt="First screen on a phone" />
+&nbsp;
+<img src="docs/mobile-works.jpg" width="220" alt="Works on a phone" />
+
+</div>
+
+**Design & development:** [Oleksii Bezklynskyi](https://ttjelky.github.io/portfolio/) — I build websites for local businesses. Photos: Unsplash.
+
+---
+
+## Для розробника (UA)
 
 Концепт сайту для студії автодетейлінгу в Києві. Постерна естетика (контурні номери, зернистість, «зім'ятий папір»), гігантська типографіка Inter Tight, аркуші секцій, що наїжджають один на одного.
 
